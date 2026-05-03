@@ -1,0 +1,16 @@
+bin/
+obj/
+artifacts/
+
+.vs/
+.vscode/
+*.user
+*.suo
+*.rsuser
+
+*.log
+logs/
+src/Ontrak.PO.Api/build_*.txt
+
+src/Ontrak.PO.Api/appsettings.Development.json
+src/Ontrak.PO.Api/appsettings.*.local.json
